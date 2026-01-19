@@ -8,6 +8,12 @@ jobs:
 
 
         steps:
+            - name: Checkout Code
+              uses: actions/checkout@v4
+
+            - name: Setup Node
+              uses: actions/setup-node@v4
+            
             - name: lint
               run: npm run lint
 
