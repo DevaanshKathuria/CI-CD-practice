@@ -13,8 +13,11 @@ jobs:
 
             - name: Setup Node
               uses: actions/setup-node@v4
+              with: 
+                node-version: 22
+                cache: "npm"
             
-            - name: lint
+            - name: Run lint
               run: npm run lint
 
             - name: test
